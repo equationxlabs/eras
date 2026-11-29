@@ -1,0 +1,13 @@
+{
+  "name": "eras",
+  "owner": { "name": "EquationX Labs", "url": "https://github.com/equationxlabs" },
+  "plugins": [
+    {
+      "name": "eras",
+      "source": "./",
+      "description": "Period film looks for video: silent film, 1940s noir, Super 8, with matching title cards.",
+      "category": "media",
+      "homepage": "https://github.com/equationxlabs/eras"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "eras",
+  "displayName": "Eras",
+  "version": "0.1.0",
+  "description": "Period film looks for video: silent film, 1940s noir, Super 8. Title cards, seeded renders, and a check the agent runs before handing over.",
+  "author": { "name": "EquationX Labs", "url": "https://github.com/equationxlabs" },
+  "homepage": "https://github.com/equationxlabs/eras",
+  "repository": "https://github.com/equationxlabs/eras",
+  "license": "MIT",
+  "keywords": ["video", "ffmpeg", "film-look", "silent-film", "noir", "super8"]
+}

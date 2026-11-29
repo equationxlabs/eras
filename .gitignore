@@ -1,0 +1,4 @@
+node_modules/
+*.sheet.jpg
+.DS_Store
+out/
